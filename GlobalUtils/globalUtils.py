@@ -13,7 +13,9 @@ import re
 import time
 import json
 
-load_dotenv()
+# Load .env from safe location outside project directory
+env_path = os.path.expanduser('~/SideProject/env-safe-house/.env')
+load_dotenv(env_path)
 
 NULL_ADDRESS = '0x0000000000000000000000000000000000000000'
 
